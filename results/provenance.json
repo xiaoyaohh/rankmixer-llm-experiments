@@ -1,0 +1,114 @@
+{
+  "archives": {
+    "runner_search": {
+      "archive": "rankmixer-autonomous-20261117-results.tar.gz",
+      "local_location": "local_only/archives/rankmixer-autonomous-20261117-results.tar.gz",
+      "sha256": "2436f079642a65c049d51ce30ec54ada2e07cf305c6be62386fe83885f9e39e3"
+    },
+    "cli_search": {
+      "archive": "rankmixer-codex-cli-20261118-results.tar.gz",
+      "local_location": "local_only/archives/rankmixer-codex-cli-20261118-results.tar.gz",
+      "sha256": "dbf22d5e8cabc0f0cb1f32391bcdb3f9973c023ee7c3cc0c84167923f9735a08"
+    },
+    "seed2025_protocol": {
+      "archive": "rankmixer-seed2025-protocol.tar.gz",
+      "local_location": "local_only/archives/rankmixer-seed2025-protocol.tar.gz",
+      "sha256": "38e279ff2196f7d5b273f75c62be3eacf620f3e8bef6b5414b519e334e92127a"
+    },
+    "seed2025_results": {
+      "archive": "rankmixer-seed2025-results.tar.gz",
+      "local_location": "local_only/archives/rankmixer-seed2025-results.tar.gz",
+      "sha256": "af9afa98ffb292958c18390225f12c79d389e03ac8ff31acfc0cc62cd49c9e97"
+    }
+  },
+  "sources": {
+    "baseline": {
+      "source_sha256": "b409ca1840b1c31c272e7b098d5612e67b0d6931809c5cc3ec542a5f64d2b7ea",
+      "files": {
+        "numeric_projection.py": {
+          "sha256": "7f3503d35cce5988d947db8435b71221c6f05c934a912bea4bfe0bc30eb8aff4",
+          "protocol_member": "sources/baseline/numeric_projection.py",
+          "executed_result_member": "baseline/source/numeric_projection.py",
+          "search_archive": "rankmixer-codex-cli-20261118-results.tar.gz",
+          "search_member": "baseline/source/numeric_projection.py"
+        },
+        "recipe.py": {
+          "sha256": "70fc0dcc6548e7d52a7fd191692cbd0dbec778be8180db2ca378a7de0d040c2e",
+          "protocol_member": "sources/baseline/recipe.py",
+          "executed_result_member": "baseline/source/recipe.py",
+          "search_archive": "rankmixer-codex-cli-20261118-results.tar.gz",
+          "search_member": "baseline/source/recipe.py"
+        }
+      }
+    },
+    "runner_best": {
+      "source_sha256": "fc422a9bab1dc47d2ec232b1b2d6cc24a01aaa7d32da8b9260fe9857c3bd45b4",
+      "files": {
+        "numeric_projection.py": {
+          "sha256": "15a5afe81de44d774c03379170f92d9a45d1bdf451d305053a9f97dfe141f852",
+          "protocol_member": "sources/runner_best/numeric_projection.py",
+          "executed_result_member": "runner_best/source/numeric_projection.py",
+          "search_archive": "rankmixer-autonomous-20261117-results.tar.gz",
+          "search_member": "run/trial_032/source/numeric_projection.py"
+        },
+        "recipe.py": {
+          "sha256": "09b6118acd35f6db9fca5a890cb5346aac11ddfacd88b449f3734a97833ddb98",
+          "protocol_member": "sources/runner_best/recipe.py",
+          "executed_result_member": "runner_best/source/recipe.py",
+          "search_archive": "rankmixer-autonomous-20261117-results.tar.gz",
+          "search_member": "run/trial_032/source/recipe.py"
+        }
+      }
+    },
+    "cli_best": {
+      "source_sha256": "d020c34999dab8bf290f1ddca1071c0a9963a5723274f779564826bb4402ae1b",
+      "files": {
+        "numeric_projection.py": {
+          "sha256": "9e668e88c6c882ffb48ae75ffe3beb709451928f3b6b856675cb6b49f9a277f9",
+          "protocol_member": "sources/cli_best/numeric_projection.py",
+          "executed_result_member": "cli_best/source/numeric_projection.py",
+          "search_archive": "rankmixer-codex-cli-20261118-results.tar.gz",
+          "search_member": "ee05a104d70d011ae6d06819/source/numeric_projection.py"
+        },
+        "recipe.py": {
+          "sha256": "f34bab76aca6fd6982e31402a56e266e4816c2eeedaf52369012019bdec31dc2",
+          "protocol_member": "sources/cli_best/recipe.py",
+          "executed_result_member": "cli_best/source/recipe.py",
+          "search_archive": "rankmixer-codex-cli-20261118-results.tar.gz",
+          "search_member": "ee05a104d70d011ae6d06819/source/recipe.py"
+        }
+      }
+    },
+    "features_only": {
+      "source_sha256": "2b7fe4614c33132a77a1359c2830f5213ce0effa32ff0dd6a95e5c6f344302c1",
+      "files": {
+        "numeric_projection.py": {
+          "sha256": "9e668e88c6c882ffb48ae75ffe3beb709451928f3b6b856675cb6b49f9a277f9",
+          "protocol_member": "sources/features_only/numeric_projection.py",
+          "executed_result_member": "features_only/source/numeric_projection.py"
+        },
+        "recipe.py": {
+          "sha256": "70fc0dcc6548e7d52a7fd191692cbd0dbec778be8180db2ca378a7de0d040c2e",
+          "protocol_member": "sources/features_only/recipe.py",
+          "executed_result_member": "features_only/source/recipe.py"
+        }
+      }
+    },
+    "recipe_only": {
+      "source_sha256": "134a60665b020c86eba45dbe3f251cf36c8fda61598d85f3f0c7c25324a3a3ae",
+      "files": {
+        "numeric_projection.py": {
+          "sha256": "7f3503d35cce5988d947db8435b71221c6f05c934a912bea4bfe0bc30eb8aff4",
+          "protocol_member": "sources/recipe_only/numeric_projection.py",
+          "executed_result_member": "recipe_only/source/numeric_projection.py"
+        },
+        "recipe.py": {
+          "sha256": "f34bab76aca6fd6982e31402a56e266e4816c2eeedaf52369012019bdec31dc2",
+          "protocol_member": "sources/recipe_only/recipe.py",
+          "executed_result_member": "recipe_only/source/recipe.py"
+        }
+      }
+    }
+  },
+  "selection": "Frozen protocol source files are the canonical historical variants; all ten match the executed copies in the seed2025 results archive byte for byte."
+}

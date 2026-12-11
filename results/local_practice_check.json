@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "scope": "synthetic interface check; not a benchmark result",
+  "checks": [
+    "run_trial arguments",
+    "one-step training",
+    "result.json",
+    "checkpoint save and independent CPU reload",
+    "sklearn AUC agreement"
+  ],
+  "environment": {
+    "python": "3.14.3",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.4",
+    "sklearn": "1.9.1"
+  },
+  "parameters": {
+    "seed": 2024,
+    "rows_per_split": 8,
+    "vocab_sizes": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "batch_size": 2,
+    "epochs": 1,
+    "training_steps": 1,
+    "lr_dense": 0.0005,
+    "lr_embed": 0.005
+  },
+  "result": {
+    "mode": "smoke",
+    "seed": 2024,
+    "lr_dense": 0.0005,
+    "lr_embed": 0.005,
+    "best_epoch": 1,
+    "best_val_auc": 0.375,
+    "elapsed_seconds": 9.284628599882126
+  },
+  "independent_auc": 0.375,
+  "temporary_files_removed": true
+}

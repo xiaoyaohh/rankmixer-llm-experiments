@@ -1,0 +1,28 @@
+{
+  "seed_2024_reference_auc": {
+    "baseline": 0.7882280208180871,
+    "runner_best": 0.7937325618198134,
+    "cli_best": 0.7939525548851218
+  },
+  "source_archives": {
+    "rankmixer-autonomous-20261117-results.tar.gz": "2436f079642a65c049d51ce30ec54ada2e07cf305c6be62386fe83885f9e39e3",
+    "rankmixer-codex-cli-20261118-results.tar.gz": "dbf22d5e8cabc0f0cb1f32391bcdb3f9973c023ee7c3cc0c84167923f9735a08"
+  },
+  "variants": {
+    "baseline": {
+      "source_sha256": "b409ca1840b1c31c272e7b098d5612e67b0d6931809c5cc3ec542a5f64d2b7ea"
+    },
+    "runner_best": {
+      "source_sha256": "fc422a9bab1dc47d2ec232b1b2d6cc24a01aaa7d32da8b9260fe9857c3bd45b4"
+    },
+    "cli_best": {
+      "source_sha256": "d020c34999dab8bf290f1ddca1071c0a9963a5723274f779564826bb4402ae1b"
+    },
+    "features_only": {
+      "source_sha256": "2b7fe4614c33132a77a1359c2830f5213ce0effa32ff0dd6a95e5c6f344302c1"
+    },
+    "recipe_only": {
+      "source_sha256": "134a60665b020c86eba45dbe3f251cf36c8fda61598d85f3f0c7c25324a3a3ae"
+    }
+  }
+}

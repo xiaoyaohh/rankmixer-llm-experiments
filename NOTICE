@@ -1,0 +1,9 @@
+RankMixer LLM-guided experiment optimization
+Copyright 2026 RankMixer experiment project contributors
+
+This project includes an adapted public-data installer from Ray-Tiann/AutoRSE.
+AutoRSE is distributed under the Apache License, Version 2.0.
+Upstream: https://github.com/Ray-Tiann/AutoRSE
+The installer default project root and its help text have been changed.
+See THIRD_PARTY_NOTICES.md and third_party/AutoRSE/ for retained notices.
+No benchmark datasets, training weights or external CLI binaries are distributed.

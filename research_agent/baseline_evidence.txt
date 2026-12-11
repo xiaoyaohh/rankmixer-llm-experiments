@@ -1,0 +1,6 @@
+Historical RankMixer reference (previous RTX 4090 instance): Criteo-5M, seed 2024, batch 2048, three epochs.
+Public validation AUC per epoch (rounded): 0.7721, 0.7830, 0.7882. Exact selected AUC: 0.7882280208180871.
+Reference epoch-1 batch losses for steps 1–8: 0.645450, 3.690377, 2.469483, 0.675189, 3.548956, 0.750714, 0.644743, 0.597175.
+Earlier controlled experiment: dense RMSprop linear warmup from 0.0001 to 0.001 over the first 20 updates produced AUC 0.7878594185967887. The first-20 maximum loss increased from 3.690377 to 8.964276. The reference was retained.
+Earlier short smoke: learnable weights for the 16-token pooling produced AUC 0.64453125 versus 0.64501953125 on just 128 validation rows and eight training batches. This was not a full score.
+Earlier bounded rate search produced one strong validation result with doubled embedding LR. It is a useful reference for interpreting results, not a requirement to repeat a rate sweep.

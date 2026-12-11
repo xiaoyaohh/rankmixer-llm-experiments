@@ -1,0 +1,26 @@
+{
+  "stage": "early direct-assistant controlled experiment",
+  "execution": "The assistant in the historical chat selected and implemented a candidate, operated AutoDL over SSH, and reviewed the results; it was not the later DeepSeek runner or DeepSeek-backed Codex CLI search.",
+  "interface_note": "The historical chat later corrected its interface name to ChatGPT Work. The exact underlying model is not established by the result archive.",
+  "budget": "one same-machine baseline and one candidate full training; not a third matched six-hour search",
+  "seed": 2024,
+  "epochs": 3,
+  "train_batch_size": 2048,
+  "training_steps_per_arm": 5862,
+  "baseline_auc": 0.7882280208180871,
+  "candidate_auc": 0.7878594185967887,
+  "candidate": "dense RMSprop linear warmup in the first 20 updates, from 0.0001 to 0.001",
+  "delta_auc": -0.0003686022212984197,
+  "decision": "retain baseline",
+  "evaluation_scope": "best full-public-validation AUC reported by training; no separate checkpoint-reload evaluation artifact in this archive",
+  "evidence": {
+    "archive": "local_only/archives/codex_formal_seed2024_results.tar.gz",
+    "sha256": "8c37c950b74134df5c1cc7856e9abbe30c98b2bf8d2f2e8e4cca7d8bceebac58",
+    "members": [
+      "comparison.json",
+      "baseline/run/result.json",
+      "dense_warmup/run/result.json",
+      "change.diff"
+    ]
+  }
+}

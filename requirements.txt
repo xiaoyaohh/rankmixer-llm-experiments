@@ -1,0 +1,4 @@
+# Local training / CPU checks. For the historical GPU environment see docs/reproduction.md.
+numpy>=1.26,<3
+scikit-learn==1.9.1
+torch>=2.8,<3

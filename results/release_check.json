@@ -1,0 +1,175 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-12-11T08:31:26.452870+00:00",
+  "method": "temporary Git metadata; ls-files --others --exclude-standard; no project .git mutation",
+  "candidate_files": 69,
+  "text_files_scanned": 66,
+  "maximum_file_bytes": 5242880,
+  "required_files": 42,
+  "ignore_rule_checks": [
+    {
+      "path": "local_only/evidence.bin",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": "benchmark/data.bin",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": "experiments/result.json",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": "runs/result.json",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": ".env",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": ".env.private",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": "weights/checkpoint.bin",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": "cache/temporary.bin",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": "__pycache__/module.pyc",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": ".pytest_cache/state",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": ".venv/pyvenv.cfg",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": ".codex/auth.json",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": ".agents/state.json",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": "nested/auth.json",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": "nested/credentials.json",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": "private.pem",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": "id_ed25519",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": "raw/result.jsonl",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": "raw/model.pt",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": "raw/features.npy",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": "raw/evidence.tar.gz",
+      "expected_ignored": true,
+      "ignored": true,
+      "passed": true
+    },
+    {
+      "path": "README.md",
+      "expected_ignored": false,
+      "ignored": false,
+      "passed": true
+    },
+    {
+      "path": ".env.example",
+      "expected_ignored": false,
+      "ignored": false,
+      "passed": true
+    },
+    {
+      "path": "scripts/check_release.py",
+      "expected_ignored": false,
+      "ignored": false,
+      "passed": true
+    },
+    {
+      "path": "research_agent/sources/baseline/numeric_projection.py",
+      "expected_ignored": false,
+      "ignored": false,
+      "passed": true
+    },
+    {
+      "path": "results/metrics.json",
+      "expected_ignored": false,
+      "ignored": false,
+      "passed": true
+    },
+    {
+      "path": "docs/rankmixer_trajectory.png",
+      "expected_ignored": false,
+      "ignored": false,
+      "passed": true
+    }
+  ],
+  "findings": [],
+  "limitations": "Common-pattern scan only. It is not a complete security proof. Ignored data, evidence, credentials and service state are not read."
+}

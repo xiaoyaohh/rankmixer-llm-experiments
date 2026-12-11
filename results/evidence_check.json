@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "early_direct_control": "passed",
+  "archives_verified": 5,
+  "frozen_source_files_verified": 10,
+  "seed2024_evaluated_candidates": [
+    32,
+    26
+  ],
+  "seed2025_independent_evaluations": 5,
+  "scope": "archived evidence verification; no checkpoint or GPU recomputation"
+}

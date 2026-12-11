@@ -1,0 +1,88 @@
+{
+  "metric": "sklearn ROC AUC on the fixed Criteo-5M public validation split",
+  "validation_rows": 500000,
+  "train_rows": 4000000,
+  "training_epochs": 3,
+  "training_batch_size": 2048,
+  "evaluation": "reload the selected best-epoch checkpoint and recompute full validation AUC",
+  "seed2024_search": {
+    "runner_search": {
+      "seed": 2024,
+      "budget_seconds": 21600,
+      "elapsed_seconds": 21311.784,
+      "baseline_auc": 0.7882280208180871,
+      "best_id": "trial_032",
+      "best_auc": 0.7937325618198134,
+      "independently_evaluated_candidates": 32,
+      "recorded_trials_including_smoke_and_failures": 38,
+      "first_improvement_id": "trial_008",
+      "first_improvement_minutes": 90.44265203873316,
+      "summary_member": "run/summary.json",
+      "events_member": "run/events.jsonl",
+      "best_evaluation_member": "run/trial_032/evaluation/output/result.json"
+    },
+    "cli_search": {
+      "seed": 2024,
+      "budget_seconds": 21600,
+      "elapsed_seconds": 20981.467,
+      "baseline_auc": 0.7882280208180871,
+      "best_id": "ee05a104d70d011ae6d06819",
+      "best_auc": 0.7939525548851218,
+      "independently_evaluated_candidates": 26,
+      "recorded_trials_including_smoke_and_failures": 57,
+      "first_improvement_id": "3053fc64403e56de8693af85",
+      "first_improvement_minutes": 24.256197774410246,
+      "summary_member": "summary.json",
+      "events_member": "events.jsonl",
+      "best_evaluation_member": "ee05a104d70d011ae6d06819/evaluation/output/result.json"
+    }
+  },
+  "seed2025_frozen_replication_and_ablation": {
+    "baseline": {
+      "seed": 2025,
+      "auc": 0.7878757005975238,
+      "best_epoch": 3,
+      "training_steps": 5862,
+      "kind": "frozen_configuration_replication",
+      "evaluation_member": "baseline/evaluation/output/result.json"
+    },
+    "runner_best": {
+      "seed": 2025,
+      "auc": 0.7922595811891485,
+      "best_epoch": 3,
+      "training_steps": 5862,
+      "kind": "frozen_configuration_replication",
+      "evaluation_member": "runner_best/evaluation/output/result.json"
+    },
+    "cli_best": {
+      "seed": 2025,
+      "auc": 0.7935570720262293,
+      "best_epoch": 3,
+      "training_steps": 5862,
+      "kind": "frozen_configuration_replication",
+      "evaluation_member": "cli_best/evaluation/output/result.json"
+    },
+    "features_only": {
+      "seed": 2025,
+      "auc": 0.7882112690504466,
+      "best_epoch": 3,
+      "training_steps": 5862,
+      "kind": "human_constructed_ablation",
+      "evaluation_member": "features_only/evaluation/output/result.json"
+    },
+    "recipe_only": {
+      "seed": 2025,
+      "auc": 0.7942989737407725,
+      "best_epoch": 3,
+      "training_steps": 5862,
+      "kind": "human_constructed_ablation",
+      "evaluation_member": "recipe_only/evaluation/output/result.json"
+    }
+  },
+  "limitations": [
+    "One search per Agent system; the 2025 runs use frozen configurations, not new searches.",
+    "The public validation split was repeatedly used for selection.",
+    "No AutoRSE hidden-test reproduction, statistical-significance claim, or causal framework comparison.",
+    "recipe_only is a human-constructed seed2025 ablation, not an Agent search record."
+  ]
+}

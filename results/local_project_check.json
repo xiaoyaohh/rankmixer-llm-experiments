@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "scope": "local functionality; no historical GPU AUC reproduction",
+  "environment": {
+    "python": "3.14.3"
+  },
+  "compiled_python_files": 30,
+  "frozen_variants": [
+    {
+      "variant": "baseline",
+      "source_digest": "passed",
+      "candidate_policy": "passed"
+    },
+    {
+      "variant": "runner_best",
+      "source_digest": "passed",
+      "candidate_policy": "passed"
+    },
+    {
+      "variant": "cli_best",
+      "source_digest": "passed",
+      "candidate_policy": "passed"
+    },
+    {
+      "variant": "features_only",
+      "source_digest": "passed",
+      "candidate_policy": "passed"
+    },
+    {
+      "variant": "recipe_only",
+      "source_digest": "passed",
+      "candidate_policy": "passed"
+    }
+  ],
+  "local_archives": [
+    {
+      "archive": "runner_search",
+      "status": "not included in this checkout"
+    },
+    {
+      "archive": "cli_search",
+      "status": "not included in this checkout"
+    },
+    {
+      "archive": "seed2025_protocol",
+      "status": "not included in this checkout"
+    },
+    {
+      "archive": "seed2025_results",
+      "status": "not included in this checkout"
+    }
+  ],
+  "model_checks": "not requested",
+  "data_headers": "not present"
+}
