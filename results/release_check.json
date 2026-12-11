@@ -1,11 +1,11 @@
 {
   "status": "passed",
-  "checked_at_utc": "2026-12-11T08:31:26.452870+00:00",
+  "checked_at_utc": "2026-12-11T10:38:14.404491+00:00",
   "method": "temporary Git metadata; ls-files --others --exclude-standard; no project .git mutation",
-  "candidate_files": 69,
-  "text_files_scanned": 66,
+  "candidate_files": 70,
+  "text_files_scanned": 67,
   "maximum_file_bytes": 5242880,
-  "required_files": 42,
+  "required_files": 50,
   "ignore_rule_checks": [
     {
       "path": "local_only/evidence.bin",

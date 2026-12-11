@@ -27,6 +27,9 @@ RAW_SUFFIXES = (".jsonl", ".pt", ".pth", ".npy", ".npz", ".tar.gz", ".tar", ".zi
 VARIANTS = ("baseline", "runner_best", "cli_best", "features_only", "recipe_only")
 REQUIRED = (
     ".gitignore", ".gitattributes", ".env.example", "README.md",
+    "LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md",
+    "third_party/AutoRSE/LICENSE", "third_party/AutoRSE/THIRD_PARTY_NOTICES.md",
+    "docs/licensing.md", "docs/github-upload.md", ".github/workflows/checks.yml",
     "numeric_projection.py", "train.py", "run_trial.py", "random_search.py",
     "agent_search.py", "install_public_data.py", "requirements.txt",
     "research_agent/README.md", "research_agent/runner.py", "research_agent/worker.py",
@@ -151,7 +154,7 @@ def check(project):
         if not target.exists():
             target.write_text("{}\n" if relative == REPORT else "", encoding="utf-8")
     candidates, ignore_checks = git_candidates(project)
-    (project / MANIFEST).write_text("\n".join(candidates) + "\n", encoding="utf-8")
+    (project / MANIFEST).write_text("\n".join(candidates) + "\n", encoding="utf-8", newline="\n")
     findings = []
     selected = set(candidates)
     for path in REQUIRED:
@@ -192,7 +195,7 @@ def check(project):
         "ignore_rule_checks": ignore_checks, "findings": findings,
         "limitations": "Common-pattern scan only. It is not a complete security proof. Ignored data, evidence, credentials and service state are not read.",
     }
-    (project / REPORT).write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (project / REPORT).write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(f"{report['status'].upper()}: {len(candidates)} upload candidates; {len(findings)} findings")
     for finding in findings:
         number = f":{finding['line']}" if finding["line"] is not None else ""

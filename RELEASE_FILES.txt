@@ -1,5 +1,6 @@
 .env.example
 .gitattributes
+.github/workflows/checks.yml
 .gitignore
 LICENSE
 NOTICE

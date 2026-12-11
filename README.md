@@ -1,5 +1,7 @@
 # RankMixer：LLM 驱动的推荐模型实验优化
 
+[![Source checks](https://github.com/xiaoyaohh/rankmixer-llm-experiments/actions/workflows/checks.yml/badge.svg)](https://github.com/xiaoyaohh/rankmixer-llm-experiments/actions/workflows/checks.yml)
+
 本项目围绕固定的 RankMixer 点击率预测任务，比较两种 LLM 驱动的实验方式：DeepSeek 提案加固定流程 runner，以及 DeepSeek 通过 Codex CLI 自主使用代码和终端工具。两套系统各有六小时搜索预算，后续使用冻结配置复跑和人工设计的消融检验结果。模型、训练与独立复评均复用现有实现。本项目使用 Criteo-5M **公开验证集 AUC**，不是 AutoRSE 官方隐藏测试成绩。
 
 ## 项目能力范围
@@ -58,6 +60,8 @@ python scripts/check_release.py
 ```
 
 第一项检查五组冻结哈希、候选约束、数据头（如有本地数据）及合成输入的前向/反向传播；第二项用临时小数据走完 `run_trial → train → 保存 → 重载复评`，结束后清理临时数据和权重。合成数据 AUC 只用于检查链路，不能与上表比较。
+
+GitHub Actions 会在推送和拉取请求时自动检查源码语法、冻结源码哈希、候选约束与发布文件范围。这些轻量检查仅使用 Python 标准库，不安装训练依赖、不调用 API、不下载数据，也不代表重新运行历史 GPU 实验。合成 CPU 训练检查按上面的命令在本地运行。
 
 ## 数据与训练
 
